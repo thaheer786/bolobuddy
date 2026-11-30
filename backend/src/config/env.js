@@ -16,4 +16,5 @@ export const env = {
     '../..',
     process.env.DATA_FILE_PATH || './data/transactions.json'
   ),
+  mongoUri: process.env.MONGODB_URI,
 };
